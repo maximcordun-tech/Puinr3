@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/video-pui-gazon.jpg">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('tw-late')},4000)</script>
 <style>
 /* Hallmark · shape: Conversational FAQ · genre: editorial · theme: Solstice (by request: the current design's theme, a new layout) · variant of index.html
  * hero: Poster · nav: banner over a retracting bar · footer: statement · imagery: photographs, the owner's stand-ins and the chick film, warm · signature: the weight picker, where the photograph, the price and the reasons follow the pick · solstice: long-light
@@ -108,6 +108,10 @@ a.link { text-decoration: underline; text-decoration-thickness: 1px; }
 .js [data-tw] .w { display: inline-block; opacity: 0; transform: translateY(0.4em); filter: blur(6px); transition: opacity 560ms var(--ease-out), transform 700ms var(--ease-out), filter 560ms var(--ease-out); }
 .js [data-tw] .w.on { opacity: 1; transform: none; filter: none; }
 .tw-instant .w { transition: none !important; }
+/* until the words script has split a text, the text waits unseen (no flash of the whole line before it is written);
+   should the script never come, the text shows anyway after 4 seconds (tw-late, set in the head) */
+@media (prefers-reduced-motion: no-preference) { .js [data-tw]:not([data-tw-ready]) { visibility: hidden; } }
+.tw-late [data-tw] { visibility: visible !important; }
 
 /* ---------- chat: a square well at the foot of the screen */
 .chat-fab { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky); }
@@ -169,13 +173,19 @@ html.intro-glide .chat-fab { transition: opacity 900ms var(--ease-out), backgrou
 /* the intro: on the first visit the film holds the whole screen for 3 seconds, then the page settles around it */
 html.intro-on, html.intro-on body, html.intro-glide, html.intro-glide body { overflow: hidden; }
 html.intro-on body { cursor: wait; }
-html.intro-on .hero__film, html.intro-glide .hero__film { z-index: var(--z-modal); }
+/* the film covers everything only while it holds the screen; once it settles it goes back under the shade and the words,
+   so they come in over it one after another instead of all at once when the intro ends */
+html.intro-on .hero__film { z-index: var(--z-modal); }
 html.intro-on .nav, html.intro-on .early, html.intro-on .film-pause, html.intro-on .chat-fab, html.intro-on .actionbar, html.intro-on .poster__shade { opacity: 0; pointer-events: none; }
 html.intro-on .poster__words { display: none; }
 html.intro-on main > section:not(.hero), html.intro-on footer { visibility: hidden; }
 html.intro-glide .nav, html.intro-glide .early, html.intro-glide .film-pause, html.intro-glide .chat-fab, html.intro-glide .poster__shade { transition: opacity 900ms var(--ease-out); }
-html.intro-glide .poster__words { animation: words-in 600ms var(--ease-out) 700ms both; }
-@keyframes words-in { from { opacity: 0; transform: translateY(8px); } }
+html.intro-glide .actionbar { transition: opacity 900ms var(--ease-out), transform var(--dur-long) var(--ease-out); }
+/* the hero's entrance, every time the page opens: the headline is written a word at a time, the line under it
+   follows, then the two buttons rise into place. With the intro it starts while the film settles, never behind it. */
+.poster__words .btn-row { animation: hero-rise 700ms var(--ease-out) 1100ms both; }
+html.intro-ran .poster__words .btn-row { animation-delay: 1900ms; }
+@keyframes hero-rise { from { opacity: 0; transform: translateY(14px); } }
 
 /* ---------- every section is a question, its answer straight under it */
 .qhead { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
@@ -359,7 +369,7 @@ body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
 
 @media (prefers-reduced-motion: reduce) {
   .js [data-tw] .w { opacity: 1; transform: none; filter: none; }
-  #telefoane:target, .chat-panel.is-opening, .msg, html.intro-glide .poster__words, .offer__panel, .qa details[open] .qa__a { animation: none; }
+  #telefoane:target, .chat-panel.is-opening, .msg, .poster__words .btn-row, .offer__panel, .qa details[open] .qa__a { animation: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
   body.is-leaving { transition: none; }
 }
@@ -433,7 +443,7 @@ body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var v = document.querySelector('.hero__film');
   if (!v) return;
-  root.classList.add('intro-on');
+  root.classList.add('intro-on', 'intro-ran');
   try { history.scrollRestoration = 'manual'; } catch (e) {}
   window.scrollTo(0, 0);
   var stop = function (e) { e.preventDefault(); e.stopPropagation(); };
@@ -457,6 +467,13 @@ body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
     window.scrollTo(0, 0);
     cover();
     v.getBoundingClientRect();
+    /* the hero's words wait until the film is halfway home, then are written in front of the reader */
+    var held = document.querySelectorAll('.hero [data-tw]');
+    held.forEach(function (el) { el.setAttribute('data-tw-hold', ''); });
+    setTimeout(function () {
+      held.forEach(function (el) { el.removeAttribute('data-tw-hold'); });
+      document.dispatchEvent(new CustomEvent('tw:release'));
+    }, 700);
     root.classList.remove('intro-on');
     root.classList.add('intro-glide');
     v.style.transition = 'transform 1400ms cubic-bezier(.65,0,.35,1)';
@@ -479,8 +496,8 @@ body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
 })();
 </script>
     <div class="container poster__words">
-      <h1 id="hero-h" data-tw>Pui Hubbard vii, din Corjeuți</h1>
-      <p class="lead" data-tw>Vaccinați, de 500-600g, 1kg și 2kg+, de la 46 lei bucata.</p>
+      <h1 id="hero-h" data-tw data-tw-beat="150">Pui Hubbard vii, din Corjeuți</h1>
+      <p class="lead" data-tw data-tw-delay="450">Vaccinați, de 500-600g, 1kg și 2kg+, de la 46 lei bucata.</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
         <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
@@ -715,7 +732,7 @@ body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
   </div>
 </footer>
 
-<nav class="actionbar" aria-label="Acțiuni rapide">
+<nav class="actionbar" aria-label="Acțiuni rapide" data-bar="hidden" inert>
   <div class="container actionbar__in">
     <p class="actionbar__what"><strong>Pui Hubbard vii</strong><span>de la 46 lei bucata</span></p>
     <a class="btn btn--primary" href="comanda.html">Comandă pui</a>

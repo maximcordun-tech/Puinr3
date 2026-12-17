@@ -49,12 +49,14 @@
       var el = queue.shift();
       if (passed(el) || (skimming() && !el._fast)) { show(el); continue; }
       var wait = Math.max(0, lastStart + 120 - performance.now()); lastStart = performance.now() + wait;
+      /* data-tw-delay: a text that should follow the one before it a moment later (the hero's line) */
+      var extra = el._fast ? 0 : (+el.getAttribute('data-tw-delay') || 0);
       active++;
       (function (el, my) {
         setTimeout(function () {
           if (my !== gen && !el._fast) { show(el); finish(); return; }
           write(el, finish);
-        }, wait);
+        }, wait + extra);
       })(el, gen);
     }
   }
@@ -73,7 +75,7 @@
     if (el._twDone) { done(); return; } el._twDone = true;
     var my = gen, words = el._tw, i = 0; el._twRun = true; el._twFlush = false;
     /* a heading word every 110ms, running text every 45ms (a menu jump: 60 and 25) */
-    var big = el.matches('h1,h2,h3'), beat = el._fast ? (big ? 60 : 25) : (big ? 110 : 45);
+    var big = el.matches('h1,h2,h3'), beat = el._fast ? (big ? 60 : 25) : (+el.getAttribute('data-tw-beat') || (big ? 110 : 45));
     (function step() {
       if (my !== gen) { el._twRun = false; if (!el._fast) show(el); return; }
       if (el._twFlush) { for (; i < words.length; i++) words[i].classList.add('on'); }
@@ -86,9 +88,17 @@
   if (!reduce && 'IntersectionObserver' in window) {
     tws.forEach(prepare);
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); enqueue(e.target); } });
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        /* data-tw-hold: the home page's intro is still running; the text is written when it lets go (tw:release) */
+        if (e.target.hasAttribute('data-tw-hold')) { e.target._twWait = true; return; }
+        io.unobserve(e.target); enqueue(e.target);
+      });
     }, { rootMargin: '0px 0px -8% 0px' });
     tws.forEach(function (el) { io.observe(el); });
+    document.addEventListener('tw:release', function () {
+      tws.forEach(function (el) { if (el._twWait && !el.hasAttribute('data-tw-hold')) { el._twWait = false; io.unobserve(el); enqueue(el); } });
+    });
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href*="#"]');
       if (!a) return;
@@ -106,6 +116,8 @@
       });
     });
   }
+
+  tws.forEach(function (el) { el.setAttribute('data-tw-ready', ''); });
 
   /* ---------------------------------------------------------------- live: open now */
   function nowParts() {

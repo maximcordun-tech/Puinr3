@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="ro" data-type="place" data-motion="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pui Corjeuți: pui Hubbard vii în nordul Moldovei</title>
+<meta name="description" content="Pui Hubbard vii și vaccinați, de 500–600g, 1kg și 2kg+, de la ferma din Corjeuți. Comandați online, ridicați de la 7:00 la 19:00.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pui Corjeuți: pui Hubbard vii">
+<meta property="og:description" content="Pui vaccinați de 500–600g, 1kg și 2kg+. De la 46 lei bucata.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3ebdc">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/video-pui-gazon.jpg">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Conversational FAQ · genre: editorial · theme: Solstice (by request: the current design's theme, a new layout) · variant of index.html
+ * hero: Poster · nav: banner over a retracting bar · footer: statement · imagery: photographs, the owner's stand-ins and the chick film, warm · signature: the weight picker, where the photograph, the price and the reasons follow the pick · solstice: long-light
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · fold: pass · draw: a7abc1 · job: buy · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the 3D chick and the sign-up year are kept from the last build, so the new beats are the poster, the picker, the pinned steps and the statement close */
+/* Hallmark · dismissed 58 · the words are the owner's own copy kept from index.html, and two of the three weight panels (about 150 words) are hidden at any time; each screen still carries one question and its answer */
+/* Hallmark · dismissed 69 · 500-600g, 1kg and 2kg+ are the names of the three chicks the farm sells, so every section that talks about a weight names it */
+@import url("assets/tokens.css");
+@import url("assets/base.css");
+
+:root {
+  --nav-h: 72px;
+  --banner-h: 36px;
+  --color-band-muted: color-mix(in oklab, var(--color-paper) 74%, var(--color-ink));
+  --color-band-rule: color-mix(in oklab, var(--color-paper) 24%, var(--color-ink));
+  --color-band-bar: color-mix(in oklab, var(--color-paper) 12%, var(--color-ink));
+  --color-band-pick: color-mix(in oklab, var(--color-paper) 22%, var(--color-ink));
+  --color-paper-soft: color-mix(in oklab, var(--color-paper) 88%, var(--color-ink));
+  --color-shade: color-mix(in oklab, var(--color-ink) 50%, transparent);
+  --color-shade-deep: color-mix(in oklab, var(--color-ink) 86%, transparent);
+  --color-tint: color-mix(in oklab, var(--color-gold) 30%, transparent);
+  --color-clear: color-mix(in oklab, var(--color-gold) 0%, transparent);
+  --film-filter: sepia(0.28) saturate(0.94) brightness(0.96);
+}
+
+/* ---------- page basics */
+body { color: var(--color-ink); }
+.lead { color: var(--color-ink-2); }
+.small { font: 600 var(--text-sm)/1.4 var(--font-outlier); color: var(--color-muted); }
+.section { padding-block: var(--space-2xl); }
+.band-ink, .band-paper { padding-block: var(--space-3xl); }
+.band-ink { background: var(--color-ink); color: var(--color-paper); }
+.band-ink .lead { color: var(--color-band-muted); }
+.band-ink :focus-visible { outline-color: var(--color-paper); }
+.band-paper { background: var(--color-paper-2); }
+.head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.head--split { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; }
+.head--split > h2 { grid-column: 1 / span 6; }
+.head--split > p { grid-column: 8 / span 5; }
+@media (max-width: 60rem) { .head--split > h2, .head--split > p { grid-column: 1 / -1; } }
+.btn-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); }
+a.link { text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* ---------- controls: the vermilion pill and the plain underlined one */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 600 var(--text-md)/1 var(--font-outlier); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--secondary, .btn--quiet { padding: 0 var(--space-2xs); border-radius: 0; background: none; color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; transition: text-decoration-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.band-ink .btn:focus-visible { outline-color: var(--color-paper); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+  .btn--secondary:hover, .btn--quiet:hover { background: none; text-decoration-color: var(--color-accent); }
+  a.link:hover, .phones a:hover, .colophon a:hover, .footer__legal a:hover { text-decoration-color: var(--color-accent); }
+}
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- the banner and the nav */
+.early { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: var(--space-2xs) var(--space-md); padding: var(--space-xs) var(--gutter); background: var(--color-ink); color: var(--color-paper); text-decoration: none; font: 400 var(--text-sm)/1.45 var(--font-body); text-align: center; }
+.early strong { font-weight: 600; }
+.early span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; font-weight: 600; }
+.early:focus-visible { outline: 2px solid var(--color-paper); outline-offset: -4px; }
+@media (hover: hover) and (pointer: fine) { .early:hover span { text-decoration-thickness: 2px; } }
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav__bar { position: relative; display: flex; align-items: center; gap: var(--space-xl); min-height: var(--nav-h); }
+.skip-link { position: absolute; left: var(--gutter); top: var(--space-xs); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); transform: translateY(-200%); }
+.skip-link:focus, .skip-link:focus-visible { transform: none; }
+.nav__logo { margin-right: auto; font: 400 var(--text-xl)/1 var(--font-display); text-decoration: none; white-space: nowrap; }
+.nav__links { display: flex; align-items: center; gap: var(--space-lg); }
+.nav__link { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--text-md)/1 var(--font-body); text-decoration: none; white-space: nowrap; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+@media (hover: hover) and (pointer: fine) { .nav__link:hover { text-decoration-line: underline; text-decoration-color: var(--color-accent); } }
+.nav__actions { display: flex; align-items: center; gap: var(--space-lg); }
+.nav__toggle { display: none; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; align-items: center; justify-content: center; }
+.nav__toggle .icon { width: 24px; height: 24px; }
+@media (min-width: 64rem) and (max-width: 77.4rem) { .nav__item--wide { display: none; } }
+@media (max-width: 63.99rem) {
+  .nav__toggle { display: inline-flex; }
+  .nav__links { display: none; }
+  .nav.is-open .nav__links { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-sm) var(--gutter) var(--space-lg); background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-ink); }
+  .nav.is-open .nav__item--wide { display: block; }
+  .nav.is-open .nav__link { min-height: 56px; width: 100%; font: 400 var(--text-xl)/1 var(--font-display); border-bottom: var(--rule-hair) solid var(--color-rule); }
+}
+@media (max-width: 40rem) { .nav__actions { display: none; } :root { --nav-h: 64px; } }
+
+/* ---------- words (the owner's ask): each word keeps its place and settles whole, a little low and soft first */
+.js [data-tw] .w { display: inline-block; opacity: 0; transform: translateY(0.4em); filter: blur(6px); transition: opacity 560ms var(--ease-out), transform 700ms var(--ease-out), filter 560ms var(--ease-out); }
+.js [data-tw] .w.on { opacity: 1; transform: none; filter: none; }
+.tw-instant .w { transition: none !important; }
+
+/* ---------- chat: a square well at the foot of the screen */
+.chat-fab { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky); }
+html.intro-glide .chat-fab { transition: opacity 900ms var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.chat-panel { position: fixed; right: var(--space-md); bottom: var(--space-md); z-index: var(--z-modal); display: flex; flex-direction: column; width: min(380px, calc(100% - 32px)); height: min(560px, calc(100dvh - 32px)); overflow: hidden; background: var(--color-paper-2); color: var(--color-ink); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.chat-panel[hidden] { display: none; }
+.chat-panel.is-opening { animation: chat-in 280ms var(--ease-out) both; transform-origin: 100% 100%; }
+@keyframes chat-in { from { opacity: 0; transform: translateY(12px) scale(0.96); } }
+.chat-head { display: flex; justify-content: space-between; align-items: center; padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.chat-head strong { font: 400 var(--text-lg)/1.2 var(--font-display); }
+.chat-x { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.chat-x:focus-visible { outline-color: var(--color-paper); outline-offset: -4px; }
+.chat-log { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); }
+.msg { max-width: 86%; padding: var(--space-sm) var(--space-sm); white-space: pre-line; font-size: var(--text-sm); line-height: 1.5; animation: msg-in 220ms var(--ease-out) both; }
+@keyframes msg-in { from { opacity: 0; transform: translateY(6px); } }
+.msg.bot { align-self: flex-start; background: var(--color-paper-3); }
+.msg.me { align-self: flex-end; background: var(--color-ink); color: var(--color-paper); }
+.msg a { color: inherit; font-weight: 600; }
+.msg.typing { display: inline-flex; align-items: center; gap: var(--space-2xs); padding: var(--space-md) var(--space-sm); }
+.msg.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-muted); animation: think 1s var(--ease-in-out) infinite; }
+.msg.typing i:nth-child(2) { animation-delay: 0.15s; }
+.msg.typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes think { 0%, 60%, 100% { transform: translateY(0); opacity: 0.4; } 30% { transform: translateY(-4px); opacity: 1; } }
+.chat-chips { display: flex; gap: var(--space-xs); overflow-x: auto; padding: 0 var(--space-sm) var(--space-sm); }
+.chat-chips button { flex: none; min-height: 44px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); background: var(--color-paper); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.chat-chips button:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) { .chat-chips button:hover { background: var(--color-paper-3); } }
+.chat-form { display: flex; gap: var(--space-xs); padding: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.chat-form input { flex: 1; min-width: 0; min-height: 48px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; background: var(--color-paper); color: var(--color-ink); }
+
+
+/* ---------- the banner, and the bar under it: over the film at the top, then it steps away while you read down */
+.nav { transition: transform var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.nav[data-over] { background: var(--color-clear); border-bottom-color: var(--color-clear); color: var(--color-paper); }
+.nav[data-over] :focus-visible { outline-color: var(--color-paper); }
+.nav[data-hide] { transform: translateY(-100%); }
+.nav.is-open { background: var(--color-paper); color: var(--color-ink); transform: none; }
+/* the skip link stays out of sight above a tall (wrapped) banner until it takes the focus */
+.skip-link:not(:focus) { opacity: 0; pointer-events: none; }
+
+/* ---------- hero: the film as a poster, the words low and left on its calm lower part */
+.poster { position: relative; display: grid; align-items: end; height: calc(100svh - var(--banner-h)); min-height: 560px; margin-top: calc(var(--nav-h) * -1); overflow: hidden; background: var(--color-ink); color: var(--color-paper); }
+.hero__film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: var(--film-filter); }
+.poster__shade { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, var(--color-shade-deep) 0%, var(--color-shade) 34%, var(--color-clear) 66%), linear-gradient(to bottom, var(--color-shade) 0%, var(--color-clear) 20%); pointer-events: none; }
+.poster__words { position: relative; z-index: 2; display: grid; justify-items: start; gap: var(--space-lg); padding-block: 0 var(--space-3xl); }
+.poster h1 { max-width: 13ch; }
+.poster .lead { max-width: 34ch; color: var(--color-paper-soft); }
+.poster :focus-visible { outline-color: var(--color-paper); }
+.film-pause { position: absolute; right: var(--gutter); bottom: var(--space-3xl); z-index: 3; display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-paper); border-radius: var(--radius-pill); background: var(--color-clear); color: var(--color-paper); font: 600 var(--text-sm)/1 var(--font-outlier); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.film-pause:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) { .film-pause:hover { background: var(--color-paper); color: var(--color-ink); } }
+@media (max-width: 40rem) {
+  .poster__words { padding-bottom: calc(var(--space-2xl) + var(--space-xl)); }
+  .poster__words .btn-row { width: 100%; }
+  .poster__words .btn--primary { flex: 1 1 100%; }
+  .film-pause { right: var(--gutter); bottom: var(--space-md); }
+}
+
+/* the intro: on the first visit the film holds the whole screen for 3 seconds, then the page settles around it */
+html.intro-on, html.intro-on body, html.intro-glide, html.intro-glide body { overflow: hidden; }
+html.intro-on body { cursor: wait; }
+html.intro-on .hero__film, html.intro-glide .hero__film { z-index: var(--z-modal); }
+html.intro-on .nav, html.intro-on .early, html.intro-on .film-pause, html.intro-on .chat-fab, html.intro-on .actionbar, html.intro-on .poster__shade { opacity: 0; pointer-events: none; }
+html.intro-on .poster__words { display: none; }
+html.intro-on main > section:not(.hero), html.intro-on footer { visibility: hidden; }
+html.intro-glide .nav, html.intro-glide .early, html.intro-glide .film-pause, html.intro-glide .chat-fab, html.intro-glide .poster__shade { transition: opacity 900ms var(--ease-out); }
+html.intro-glide .poster__words { animation: words-in 600ms var(--ease-out) 700ms both; }
+@keyframes words-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* ---------- every section is a question, its answer straight under it */
+.qhead { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.qhead .lead { max-width: 46ch; }
+
+/* ---------- what you get: the head and the chick beside four ruled facts */
+.get { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.get__head { grid-column: 1 / span 5; display: grid; gap: var(--space-md); }
+.get__head .chick3d { margin-top: var(--space-lg); }
+.chick3d { position: relative; width: 100%; max-width: 400px; aspect-ratio: 1; }
+.chick3d canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; }
+.chick3d__still { width: 100%; height: 100%; object-fit: cover; filter: var(--film-filter); }
+.chick3d.is-live .chick3d__still { display: none; }
+.facts { grid-column: 7 / span 6; margin: 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
+.facts li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: var(--gap-columns); row-gap: var(--space-xs); align-items: baseline; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.facts strong { font: 400 var(--text-title)/1.2 var(--font-display); }
+.facts p { color: var(--color-ink-2); }
+@media (max-width: 60rem) { .get__head, .facts { grid-column: 1 / -1; } .get__head .chick3d { max-width: 280px; } }
+@media (max-width: 40rem) { .facts li { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- which weight: pick one, and the photograph, the price and the reasons follow (no script needed) */
+.offer { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.offer__photos { grid-column: 1 / span 6; position: relative; aspect-ratio: 4 / 5; max-height: 720px; background: var(--color-paper-3); }
+.offer__photo { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); }
+.offer__photo:first-child { opacity: 1; }
+.offer__side { grid-column: 8 / span 5; display: grid; gap: var(--space-xl); }
+.offer__pick { margin: 0; padding: 0; border: 0; border-top: var(--rule-bar) solid var(--color-ink); min-width: 0; }
+.opt { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding: var(--space-md) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.opt input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opt__name { font: 400 var(--text-2xl)/1.1 var(--font-display); }
+.opt__price { font: 600 var(--text-md)/1.2 var(--font-outlier); font-variant-numeric: tabular-nums; }
+.opt:has(input:checked) { background: var(--color-ink); color: var(--color-paper); }
+.opt:has(input:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.opt:active { transform: scale(0.99); }
+@media (hover: hover) and (pointer: fine) { .opt:hover:not(:has(input:checked)) { background: var(--color-paper-2); } }
+.offer__panel { display: none; gap: var(--space-lg); }
+.offer__panel:first-child { display: grid; }
+.offer__price { display: flex; align-items: baseline; gap: var(--space-xs); }
+.offer__price b { font: 400 var(--text-display-s)/1 var(--font-display); font-weight: 400; font-variant-numeric: tabular-nums; }
+.offer__price span { font: 600 var(--text-md)/1 var(--font-outlier); color: var(--color-muted); }
+.offer__line { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); }
+.why { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-sm); }
+.why li { padding-left: var(--space-md); border-left: var(--rule-bar) solid var(--color-gold); }
+.why strong { display: block; font-weight: 600; }
+.signup { font: 600 var(--text-sm)/1.4 var(--font-outlier); color: var(--color-muted); }
+.signup[data-open="1"] { color: var(--color-ink); }
+.offer:has(#w500:checked) .offer__photo, .offer:has(#w1:checked) .offer__photo, .offer:has(#w2:checked) .offer__photo { opacity: 0; }
+.offer:has(#w500:checked) .offer__photo[data-for="w500"], .offer:has(#w1:checked) .offer__photo[data-for="w1"], .offer:has(#w2:checked) .offer__photo[data-for="w2"] { opacity: 1; }
+.offer:has(#w500:checked) .offer__panel, .offer:has(#w1:checked) .offer__panel, .offer:has(#w2:checked) .offer__panel { display: none; }
+.offer:has(#w500:checked) .offer__panel[data-for="w500"], .offer:has(#w1:checked) .offer__panel[data-for="w1"], .offer:has(#w2:checked) .offer__panel[data-for="w2"] { display: grid; animation: panel-in var(--dur-long) var(--ease-out) both; }
+@keyframes panel-in { from { opacity: 0; transform: translateY(6px); } }
+@media (max-width: 60rem) {
+  .offer__photos, .offer__side { grid-column: 1 / -1; }
+  .offer__photos { aspect-ratio: 4 / 3; }
+}
+
+/* ---------- when to sign up: the year on one line across the brown band */
+.season__grid { position: relative; display: grid; grid-template-columns: 7rem repeat(12, minmax(0, 1fr)); grid-template-rows: auto repeat(4, 44px); row-gap: var(--space-xs); align-items: center; }
+.season__m { padding-bottom: var(--space-xs); border-bottom: var(--rule-hair) solid var(--color-gold); font: 600 var(--text-xs)/1 var(--font-outlier); color: var(--color-band-muted); }
+.season__row { grid-column: 1; font: 600 var(--text-sm)/1.2 var(--font-outlier); }
+.season__bar { display: flex; align-items: center; height: 32px; padding: 0 var(--space-sm); border-left: var(--rule-bar) solid var(--color-gold); background: var(--color-band-bar); font: 600 var(--text-xs)/1 var(--font-outlier); white-space: nowrap; overflow: hidden; }
+.season__bar--pick { border-left-color: var(--color-paper); background: var(--color-band-pick); }
+.season__now { position: absolute; grid-row: 1 / -1; top: calc(var(--space-xs) * -1); bottom: calc(var(--space-xs) * -1); left: 50%; z-index: 1; border-left: var(--rule-bar) solid var(--color-accent); pointer-events: none; }
+.season__now i { position: absolute; top: -30px; left: 0; transform: translateX(-50%); padding: var(--space-2xs) var(--space-xs); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 600 var(--text-xs)/1 var(--font-outlier); font-style: normal; }
+.season__foot { margin-top: var(--space-2xl); }
+@media (max-width: 40rem) {
+  .season__grid { grid-template-columns: 4rem repeat(12, minmax(0, 1fr)); grid-template-rows: auto repeat(4, 30px); }
+  .season__m { font-size: 10px; border-bottom: 0; text-align: center; }
+  .season__bar { height: 20px; padding: 0; font-size: 0; }
+  .season__row { font-size: var(--text-xs); }
+}
+
+/* ---------- how to order: the photograph held while the three steps pass beside it */
+.pinned { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: start; }
+.pinned__media { grid-column: 1 / span 6; position: sticky; top: var(--space-xl); height: min(76svh, 680px); margin: 0; background: var(--color-paper-3); }
+.pinned__img { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); }
+.pinned__img:first-child, .pinned[data-step="1"] .pinned__img[data-step="1"], .pinned[data-step="2"] .pinned__img[data-step="2"], .pinned[data-step="3"] .pinned__img[data-step="3"] { opacity: 1; }
+.pinned[data-step="2"] .pinned__img:first-child, .pinned[data-step="3"] .pinned__img:first-child { opacity: 0; }
+.steps { grid-column: 8 / span 5; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: var(--space-md); min-height: min(76svh, 680px); border-top: var(--rule-hair) solid var(--color-rule); }
+.steps li:first-child { border-top: 0; }
+.steps li::before { content: counter(step); font: 400 var(--text-display)/1 var(--font-display); color: var(--color-gold); }
+.steps h3 { font-size: var(--text-section); }
+.steps p { max-width: 38ch; font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); }
+.steps .jump { gap: var(--space-xs); }
+.steps__cta { margin-top: var(--space-xl); }
+@media (max-width: 60rem) {
+  .pinned__media { grid-column: 1 / -1; position: relative; top: auto; height: auto; aspect-ratio: 4 / 3; margin-bottom: var(--space-xl); }
+  .steps { grid-column: 1 / -1; }
+  .steps li { min-height: 0; padding-block: var(--space-xl); }
+  .steps li::before { font-size: var(--text-display-s); }
+  .steps h3 { font-size: var(--text-2xl); }
+}
+
+/* ---------- care: the answer and the recipe table beside a tall photograph */
+.care { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); align-items: start; }
+.care__text { grid-column: 1 / span 6; display: grid; gap: var(--space-xl); }
+.tips { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-sm); }
+.tips li { padding-left: var(--space-md); border-left: var(--rule-bar) solid var(--color-gold); }
+.recipe h3 { margin-bottom: var(--space-md); }
+.recipe dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin: 0; border-top: var(--rule-bar) solid var(--color-ink); }
+.recipe dt, .recipe dd { margin: 0; padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.recipe dd { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.care__photo { grid-column: 8 / span 5; margin: 0; aspect-ratio: 4 / 5; }
+@media (max-width: 60rem) { .care__text, .care__photo { grid-column: 1 / -1; } .care__photo { aspect-ratio: 4 / 3; } }
+
+/* ---------- more questions: full-width disclosures, the question large */
+.qa { max-width: 60rem; border-top: var(--rule-bar) solid var(--color-ink); }
+.qa details { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.qa summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); min-height: 88px; padding-block: var(--space-md); list-style: none; cursor: pointer; font: 400 var(--text-2xl)/1.2 var(--font-display); }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after { content: "+"; flex: none; font: 400 var(--text-2xl)/1 var(--font-body); transition: transform var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.qa details[open] summary::after { transform: rotate(45deg); }
+.qa details[open] .qa__a { animation: answer-in var(--dur-long) var(--ease-out) both; }
+@keyframes answer-in { from { opacity: 0; transform: translateY(-4px); } }
+@media (hover: hover) and (pointer: fine) { .qa summary:hover::after { color: var(--color-accent); } }
+.qa__a { max-width: 60ch; padding-bottom: var(--space-lg); font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); }
+
+/* ---------- where: the map beside the address, the hours and the phones */
+.visit { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.map { grid-column: 1 / span 7; display: block; width: 100%; height: 600px; border: 0; background: var(--color-paper-3); }
+.visit__side { grid-column: 8 / span 5; display: grid; gap: var(--space-lg); }
+.visit__address { font: 400 var(--text-2xl)/1.15 var(--font-display); font-style: normal; }
+.hours { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-xs) var(--space-lg); margin: 0; }
+.hours dt { font: 600 var(--text-sm)/1.5 var(--font-outlier); color: var(--color-muted); }
+.hours dd { margin: 0; }
+.phones { margin: 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
+.phones li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: var(--space-md); padding-block: var(--space-xs); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.phones__role { grid-column: 1 / -1; font: 600 var(--text-sm)/1.3 var(--font-outlier); color: var(--color-muted); }
+.phones a { display: inline-flex; align-items: center; min-height: 44px; }
+.phones .ph-num { font: 400 var(--text-title)/1.2 var(--font-display); font-variant-numeric: tabular-nums; text-decoration: none; white-space: nowrap; }
+.phones a:not(.ph-num) { font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+#telefoane:target { animation: ring 1.6s var(--ease-out) 1; }
+@keyframes ring { 0%, 40% { background: var(--color-tint); } 100% { background: var(--color-clear); } }
+@media (hover: hover) and (pointer: fine) { .phones a:hover { text-decoration-color: var(--color-accent); } }
+@media (max-width: 60rem) { .map, .visit__side { grid-column: 1 / -1; } .map { height: 360px; } }
+
+/* ---------- footer: one closing sentence large with the order beside it, the facts beneath */
+.footer { padding-block: var(--space-3xl) calc(var(--space-xl) + var(--space-3xl)); border-top: var(--rule-bar) solid var(--color-ink); }
+.close { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: end; padding-bottom: var(--space-2xl); }
+.close h2 { grid-column: 1 / span 9; max-width: none; font-size: var(--text-display); }
+.close .btn-row { grid-column: 1 / -1; }
+.colophon { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.colophon h3 { font-size: var(--text-title); margin-bottom: var(--space-sm); }
+.colophon__where { grid-column: 1 / span 4; display: grid; gap: var(--space-xs); align-content: start; }
+.colophon__phones { grid-column: 5 / span 5; }
+.colophon__hours { grid-column: 10 / span 3; color: var(--color-ink-2); }
+.footer__address { font-style: normal; }
+.footer__phones { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); }
+.footer__phones li { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); }
+.footer__phones a[href^="tel"] { font-weight: 600; text-decoration: none; }
+.footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-2xl); font: 600 var(--text-sm)/1.4 var(--font-outlier); color: var(--color-muted); }
+@media (hover: hover) and (pointer: fine) { .colophon a:hover, .footer__legal a:hover { text-decoration-color: var(--color-accent); } }
+@media (max-width: 60rem) { .close h2, .colophon__where, .colophon__phones, .colophon__hours { grid-column: 1 / -1; } }
+
+/* ---------- the buy bar: at the foot of every screen once the hero's button has gone, on every width */
+.actionbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); background: var(--color-paper-2); border-top: var(--rule-bar) solid var(--color-ink); transition: transform var(--dur-long) var(--ease-out); }
+.actionbar[data-bar="hidden"] { transform: translateY(110%); }
+.actionbar__in { display: flex; align-items: center; gap: var(--space-lg); min-height: 72px; padding-block: var(--space-sm) calc(var(--space-sm) + env(safe-area-inset-bottom)); }
+.actionbar__what { margin-right: auto; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) var(--space-sm); }
+.actionbar__what strong { font: 400 var(--text-xl)/1.1 var(--font-display); }
+.actionbar__what span { color: var(--color-ink-2); }
+.js .actionbar ~ .chat-fab { transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.js .actionbar[data-bar="shown"] ~ .chat-fab { opacity: 0; transform: translateY(8px); pointer-events: none; }
+@media (max-width: 40rem) {
+  .chat-fab { display: none; }
+  .actionbar__in { gap: var(--space-md); }
+  .actionbar__what { display: none; }
+  .actionbar .btn--primary { flex: 1; }
+}
+
+html.intro-on .poster, html.intro-glide .poster { overflow: visible; }
+
+/* ---------- page changes */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: 220ms var(--ease-in) both vt-out; }
+::view-transition-new(root) { animation: 360ms var(--ease-out) both vt-in; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(8px); } }
+body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-tw] .w { opacity: 1; transform: none; filter: none; }
+  #telefoane:target, .chat-panel.is-opening, .msg, html.intro-glide .poster__words, .offer__panel, .qa details[open] .qa__a { animation: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  body.is-leaving { transition: none; }
+}
+</style>
+</head>
+<body>
+<!-- Variant 3 (Hallmark, same Solstice theme as index.html, a new layout): every section answers a buyer's question.
+     Kept from the owner's asks: the intro film, the words appearing on headings ([data-tw]), the 3D chick, the sign-up calendar, the chat. -->
+<a class="early" href="comanda.html"><strong>Comandă pui din timp</strong> Puii sunt limitați, înscrierile încep după Anul Nou. <span>Comandă acum</span></a>
+<header class="nav" data-over>
+  <div class="container nav__bar">
+    <a class="skip-link" href="#top">Sari la conținut</a>
+    <a class="nav__logo" href="#top">Pui Corjeuți</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#pui">Prețuri</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cum">Cum comandați</a></div>
+      <div class="nav__item nav__item--wide"><a class="nav__link" href="#ingrijire">Îngrijire</a></div>
+      <div class="nav__item nav__item--wide"><a class="nav__link" href="#intrebari">Întrebări</a></div>
+      <div class="nav__item"><a class="nav__link" href="#vizita">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Chat</button>
+      <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Meniu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+<script>
+/* the bar: over the film while the poster is under it, then paper; it steps away while you read down and comes back
+   when you scroll up, open the menu or tab into it. The banner's height is measured so the poster fills the screen. */
+(function () {
+  var nav = document.querySelector('.nav'), early = document.querySelector('.early'), root = document.documentElement;
+  function banner() { root.style.setProperty('--banner-h', (early ? early.offsetHeight : 0) + 'px'); }
+  banner(); window.addEventListener('resize', banner);
+  var lastY = window.scrollY, ticking = false;
+  function update() {
+    ticking = false;
+    var hero = document.querySelector('.poster'), y = window.scrollY, h = nav.offsetHeight;
+    var heroBottom = hero ? hero.getBoundingClientRect().bottom : 0;
+    if (heroBottom > h + 1) nav.setAttribute('data-over', ''); else nav.removeAttribute('data-over');
+    var down = y > lastY + 4, up = y < lastY - 4;
+    if (nav.classList.contains('is-open') || nav.contains(document.activeElement) || heroBottom > 0) nav.removeAttribute('data-hide');
+    else if (down) nav.setAttribute('data-hide', '');
+    else if (up) nav.removeAttribute('data-hide');
+    if (down || up) lastY = y;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener('resize', update);
+  nav.addEventListener('focusin', function () { nav.removeAttribute('data-hide'); });
+  document.addEventListener('DOMContentLoaded', update);
+})();
+</script>
+
+<main id="top">
+  <section class="hero poster" aria-labelledby="hero-h">
+    <!-- client slot: a film of the farm's own chicks replaces this stand-in (assets/video/pui-gazon.mp4) -->
+    <video class="hero__film" autoplay muted loop playsinline preload="auto" poster="assets/img/video-pui-gazon.jpg" aria-hidden="true">
+      <source src="assets/video/pui-gazon.mp4" type="video/mp4">
+    </video>
+    <div class="poster__shade" aria-hidden="true"></div>
+    <button class="film-pause" type="button" data-film-pause>Oprește filmul</button>
+<script>
+/* intro: only when someone enters the site (not when coming back from another page of it): the film holds the
+   whole screen for 3 seconds and cannot be skipped, then it settles into its field under the menu. The film never
+   changes size: it is scaled up over the screen with one transform and scaled back (transform only). */
+(function () {
+  var root = document.documentElement, KEY = 'pc-inside';
+  try { if (sessionStorage.getItem(KEY)) { sessionStorage.removeItem(KEY); return; } } catch (e) {}
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var v = document.querySelector('.hero__film');
+  if (!v) return;
+  root.classList.add('intro-on');
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  window.scrollTo(0, 0);
+  var stop = function (e) { e.preventDefault(); e.stopPropagation(); };
+  var evs = ['wheel', 'touchmove', 'keydown', 'mousedown', 'click', 'pointerdown', 'touchstart'];
+  evs.forEach(function (t) { window.addEventListener(t, stop, { capture: true, passive: false }); });
+  function release() { evs.forEach(function (t) { window.removeEventListener(t, stop, { capture: true }); }); }
+  function cover() {
+    v.style.transition = 'none';
+    v.style.transform = 'none';
+    var r = v.getBoundingClientRect(), W = innerWidth, H = innerHeight;
+    if (!r.width || !r.height) return;
+    var s = Math.max(W / r.width, H / r.height);
+    var tx = W / 2 - (r.left + s * r.width / 2), ty = H / 2 - (r.top + s * r.height / 2);
+    v.style.transformOrigin = '0 0';
+    v.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')';
+  }
+  cover();
+  window.addEventListener('resize', cover);
+  setTimeout(function () {
+    window.removeEventListener('resize', cover);
+    window.scrollTo(0, 0);
+    cover();
+    v.getBoundingClientRect();
+    root.classList.remove('intro-on');
+    root.classList.add('intro-glide');
+    v.style.transition = 'transform 1400ms cubic-bezier(.65,0,.35,1)';
+    v.style.transform = 'none';
+    setTimeout(function () {
+      ['transition', 'transform', 'transform-origin'].forEach(function (k) { v.style.removeProperty(k); });
+      root.classList.remove('intro-glide');
+      release();
+    }, 1500);
+  }, 3000);
+})();
+/* the film loops, so it carries a visible pause; under reduced motion it rests on its first frame */
+(function () {
+  var v = document.querySelector('.hero__film'), b = document.querySelector('[data-film-pause]');
+  if (!v || !b) return;
+  function label() { b.textContent = v.paused ? 'Pornește filmul' : 'Oprește filmul'; }
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  b.addEventListener('click', function () { if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } });
+  v.addEventListener('play', label); v.addEventListener('pause', label); label();
+})();
+</script>
+    <div class="container poster__words">
+      <h1 id="hero-h" data-tw>Pui Hubbard vii, din Corjeuți</h1>
+      <p class="lead" data-tw>Vaccinați, de 500-600g, 1kg și 2kg+, de la 46 lei bucata.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+        <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ferma" aria-labelledby="ferma-h">
+    <div class="container get">
+      <div class="get__head">
+        <h2 id="ferma-h" data-tw>Ce primiți de la noi?</h2>
+        <p class="lead" data-tw>Pui Hubbard vaccinați, de la o fermă din Corjeuți, și răspuns la orice întrebare despre ei.</p>
+        <div class="chick3d" data-chick3d aria-hidden="true"><img src="assets/img/u-1589050593767-a754dd738587.jpg" alt="" class="chick3d__still"></div>
+      </div>
+      <ul class="facts">
+        <li><strong data-tw>Pui vaccinați</strong><p>Fiecare pui pleacă de la noi cu toate vaccinurile potrivite vârstei lui.</p></li>
+        <li><strong data-tw>Peste 10 ani de experiență</strong><p>Creștem și vindem pui Hubbard de mai mult de zece ani.</p></li>
+        <li><strong data-tw>Ridicare de la fermă</strong><p>Veniți la Corjeuți în ziua stabilită, de la 7:00 la 19:00. Plătiți în lei sau cu cardul.</p></li>
+        <li><strong data-tw>Ascultat și ajutat</strong><p>Fiecare client e ascultat și ajutat. Vă răspundem la orice întrebare despre pui.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section band-paper" id="pui" aria-labelledby="pui-h">
+    <div class="container">
+      <div class="qhead">
+        <h2 id="pui-h" data-tw>Ce greutate să alegeți?</h2>
+        <p class="lead" data-tw>Depinde cât timp vreți să-i creșteți acasă. Alegeți una și vedeți prețul.</p>
+      </div>
+      <div class="offer">
+        <div class="offer__photos">
+          <figure class="offer__photo" data-for="w500" data-slot="alege-doi-pui"><img src="assets/img/u-1546272989-40c92939c6c2.jpg" alt="Doi pui galbeni pe pământ" loading="lazy" data-source="stand-in" data-subject="two chicks"></figure>
+          <figure class="offer__photo" data-for="w1" data-slot="alege-1kg"><img src="assets/img/photo-f7556471-960.jpg" srcset="assets/img/photo-f7556471-500.jpg 500w, assets/img/photo-f7556471-960.jpg 960w" sizes="(max-width: 960px) 100vw, 50vw" alt="Pui de carne de câteva săptămâni, cu primele pene albe" loading="lazy" data-source="stand-in" data-subject="growing broiler chicks"></figure>
+          <figure class="offer__photo" data-for="w2" data-slot="alege-pamant"><img src="assets/img/pui-galbeni-pamant.jpg" alt="Doi pui galbeni lipiți unul de altul, pe pământ la soare" loading="lazy" data-source="stand-in" data-subject="two chicks on ground"></figure>
+        </div>
+        <div class="offer__side">
+          <fieldset class="offer__pick">
+            <legend class="visually-hidden">Greutatea</legend>
+            <label class="opt"><input type="radio" name="wpick" id="w500" checked><span class="opt__name">500-600g</span><span class="opt__price">46 lei / pui</span></label>
+            <label class="opt"><input type="radio" name="wpick" id="w1"><span class="opt__name">1kg</span><span class="opt__price">50 lei / pui</span></label>
+            <label class="opt"><input type="radio" name="wpick" id="w2"><span class="opt__name">2kg+</span><span class="opt__price">100 lei / pui</span></label>
+          </fieldset>
+          <div class="offer__panels">
+            <div class="offer__panel" data-for="w500">
+              <p class="offer__price"><b>46 lei</b><span>pentru un pui de 500-600g</span></p>
+              <p class="offer__line">Îi creșteți acasă de mici, cu hrana voastră.</p>
+              <ul class="why">
+                <li><strong>Au trecut de perioada grea.</strong>Primele săptămâni sunt cele mai riscante; la 500g puiul e deja rezistent.</li>
+                <li><strong>Cresc la voi.</strong>Știți ce au mâncat și cum au fost îngrijiți.</li>
+                <li><strong>Se transportă ușor.</strong>Încap mulți într-o cutie obișnuită.</li>
+              </ul>
+              <p class="signup" data-signup="1">Înscrierile încep după Anul Nou.</p>
+              <div class="btn-row"><a class="btn btn--primary" href="comanda.html?w=500–600g">Comandă pui de 500-600g</a></div>
+            </div>
+            <div class="offer__panel" data-for="w1">
+              <p class="offer__price"><b>50 lei</b><span>pentru un pui de 1kg</span></p>
+              <p class="offer__line">Mai puțin timp până la sacrificare, mai rezistenți la frig.</p>
+              <ul class="why">
+                <li><strong>Mai puțină hrană.</strong>O parte din creștere a făcut-o la noi.</li>
+                <li><strong>Mai rezistenți.</strong>Acoperiți cu pene, suportă frigul și vremea schimbătoare.</li>
+                <li><strong>Îngrijire simplă.</strong>Nu cer condiții speciale.</li>
+              </ul>
+              <p class="signup" data-signup="3">Înscrierile încep în martie.</p>
+              <div class="btn-row"><a class="btn btn--primary" href="comanda.html?w=1kg">Comandă pui de 1kg</a></div>
+            </div>
+            <div class="offer__panel" data-for="w2">
+              <p class="offer__price"><b>100 lei</b><span>pentru un pui de 2kg+</span></p>
+              <p class="offer__line">Aproape gata. Se plătește un avans de 10% la comandă.</p>
+              <ul class="why">
+                <li><strong>Gata aproape imediat.</strong>Nu mai așteptați săptămâni.</li>
+                <li><strong>Fără coteț pregătit.</strong>Nici hrană pentru săptămâni, nici grijă zilnică.</li>
+                <li><strong>Vedeți ce luați.</strong>Greutatea și starea puiului, chiar la ridicare.</li>
+              </ul>
+              <p class="signup" data-signup="5">Înscrierile încep în mai.</p>
+              <div class="btn-row"><a class="btn btn--primary" href="comanda.html?w=2kg%2B">Comandă pui de 2kg+</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-ink" id="inscrieri" aria-labelledby="inscrieri-h">
+    <div class="container">
+      <div class="qhead">
+        <h2 id="inscrieri-h" data-tw>Când se deschid înscrierile?</h2>
+        <p class="lead" data-tw>Fiecare greutate are luna ei. Puii sunt limitați, așa că înscrieți-vă din timp.</p>
+      </div>
+      <div class="season" data-season>
+        <p class="visually-hidden">Înscrieri: 500-600g din ianuarie, 1kg din martie, 2kg+ din mai, toate până în octombrie. Puii se ridică din martie până în octombrie.</p>
+        <div class="season__grid" aria-hidden="true">
+          <span></span><span class="season__m">ian</span><span class="season__m">feb</span><span class="season__m">mar</span><span class="season__m">apr</span><span class="season__m">mai</span><span class="season__m">iun</span><span class="season__m">iul</span><span class="season__m">aug</span><span class="season__m">sep</span><span class="season__m">oct</span><span class="season__m">noi</span><span class="season__m">dec</span>
+          <span class="season__row">500-600g</span><span class="season__bar" style="grid-column: 2 / 12">înscrieri</span>
+          <span class="season__row">1kg</span><span class="season__bar" style="grid-column: 4 / 12">înscrieri</span>
+          <span class="season__row">2kg+</span><span class="season__bar" style="grid-column: 6 / 12">înscrieri</span>
+          <span class="season__row">Ridicare</span><span class="season__bar season__bar--pick" style="grid-column: 4 / 12">puii pleacă acasă</span>
+          <span class="season__now"><i>acum</i></span>
+        </div>
+      </div>
+<script>(function(){var g=document.querySelector('[data-season] .season__now');if(!g)return;var m=+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Chisinau',month:'numeric'}).format(new Date());g.style.gridColumn=String(m+1);})();</script>
+      <div class="btn-row season__foot"><a class="btn btn--primary" href="comanda.html">Comandă pui</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="cum" aria-labelledby="cum-h">
+    <div class="container">
+      <div class="qhead">
+        <h2 id="cum-h" data-tw>Cum comandați?</h2>
+        <p class="lead" data-tw>Trei pași, de la comandă până la puii acasă.</p>
+      </div>
+      <div class="pinned" data-step="1">
+        <div class="pinned__media">
+          <figure class="pinned__img" data-step="1" data-slot="cum-comanda"><img src="assets/img/u-1779866932818-4f632b4211bc.jpg" alt="Pui galbeni mici prin grădină" loading="lazy" data-source="stand-in" data-subject="chicks in garden"></figure>
+          <figure class="pinned__img" data-step="2" data-slot="cum-ziua"><img src="assets/img/u-1694854038360-56b29a16fb0c.jpg" alt="Sute de pui galbeni sub lămpi de încălzire, lângă adăpători roșii" loading="lazy" data-source="stand-in" data-subject="brooder"></figure>
+          <figure class="pinned__img" data-step="3" data-slot="cum-acasa"><img src="assets/img/u-1615828277068-3897b6b58673.jpg" alt="Un pui alb, ținut în palmă" loading="lazy" data-source="stand-in" data-subject="chick in hand"></figure>
+        </div>
+        <ol class="steps">
+          <li data-step="1"><h3 data-tw>Comandați</h3><p>Apăsați „Comandă pui” sau sunați-ne la unul dintre numerele noastre.</p><a class="btn btn--secondary jump" href="#telefoane"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Sunați la numerele noastre</a></li>
+          <li data-step="2"><h3 data-tw>Vă sunăm cu ziua</h3><p>Vânzările sunt în zilele stabilite. Vă sunăm noi și vă spunem când să veniți.</p></li>
+          <li data-step="3"><h3 data-tw>Veniți după pui</h3><p>Între 7:00 și 19:00, cu o cutie, o ladă sau un sac. Plătiți în lei sau cu cardul.</p></li>
+        </ol>
+      </div>
+<script>
+/* the held photograph follows the step in the middle of the screen; without script the first one stays */
+(function () {
+  var box = document.querySelector('.pinned'); if (!box || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) box.setAttribute('data-step', e.target.getAttribute('data-step')); });
+  }, { rootMargin: '-45% 0px -45% 0px' });
+  box.querySelectorAll('.steps li').forEach(function (li) { io.observe(li); });
+})();
+</script>
+    </div>
+  </section>
+
+  <section class="section band-paper" id="ingrijire" aria-labelledby="ingrijire-h">
+    <div class="container care">
+      <div class="care__text">
+        <div class="qhead">
+          <h2 id="ingrijire-h" data-tw>Cum îi îngrijiți acasă?</h2>
+          <p class="lead" data-tw>Cât sunt mici, până la 1kg, puii au nevoie de mâncare de calitate și de un loc uscat.</p>
+        </div>
+        <ul class="tips">
+          <li>Puneți pe jos paie sau rumeguș, uscat și fără mucegai.</li>
+          <li>Dați-le mâncare făcută după rețeta noastră.</li>
+        </ul>
+        <div class="recipe">
+          <h3 data-tw>Rețeta noastră pentru 100&nbsp;kg de mâncare</h3>
+          <dl>
+            <dt>Porumb</dt><dd>58&nbsp;kg</dd>
+            <dt>Grâu</dt><dd>15&nbsp;kg</dd>
+            <dt>Șrot de soia</dt><dd>15&nbsp;kg</dd>
+            <dt>Macuc</dt><dd>6&nbsp;kg</dd>
+            <dt>Făină de pește</dt><dd>2&nbsp;kg</dd>
+            <dt>Premix</dt><dd>2&nbsp;kg</dd>
+            <dt>Meluză</dt><dd>2&nbsp;kg</dd>
+          </dl>
+        </div>
+      </div>
+      <figure class="care__photo" data-slot="ingrijire"><img src="assets/img/u-1780832612785-4fa4e83f3e7c.jpg" alt="Un pui galben pe paie uscate" loading="lazy" data-source="stand-in" data-subject="chick on straw"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="intrebari" aria-labelledby="intrebari-h">
+    <div class="container">
+      <div class="qhead">
+        <h2 id="intrebari-h" data-tw>Mai aveți întrebări?</h2>
+        <p class="lead" data-tw>Cele mai dese, cu răspunsul scurt. Pentru restul, scrieți-ne în chat.</p>
+      </div>
+      <!-- răspunsurile marcate data-assumed trebuie confirmate de fermă -->
+      <div class="qa">
+        <details><summary>Livrați puii acasă?</summary><p class="qa__a" data-assumed>Nu, puii se ridică de la fermă, din Corjeuți, în ziua stabilită la telefon.</p></details>
+        <details><summary>Câți pui pot lua minim?</summary><p class="qa__a" data-assumed>Spuneți-ne câți pui vă trebuie când comandați. Dacă e un număr mic, sunați-ne și vă spunem dacă se poate.</p></details>
+        <details><summary>Sunt vaccinați?</summary><p class="qa__a">Da. Toți puii sunt vaccinați cu vaccinurile potrivite vârstei, înainte să fie vânduți.</p></details>
+        <details><summary>Trebuie avans?</summary><p class="qa__a">Doar pentru 2kg+: 10% din cost. La 500-600g și 1kg plătiți totul la ridicare, în lei sau cu cardul.</p></details>
+        <details><summary>Când mă pot înscrie?</summary><p class="qa__a">500-600g: după Anul Nou. 1kg: din martie. 2kg+: din mai. Puii se ridică din martie până în octombrie.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-paper" id="vizita" data-place="visit" aria-labelledby="vizita-h">
+    <div class="container">
+      <div class="qhead">
+        <h2 id="vizita-h" data-tw>Unde ne găsiți?</h2>
+        <p class="lead" data-tw>La fermă, în Corjeuți. Vă sunăm noi cu ziua în care să veniți.</p>
+      </div>
+      <div class="visit">
+        <iframe class="map" title="Harta: ferma din Corjeuți" src="https://www.google.com/maps?q=48.193331,27.046609&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="visit__side">
+          <address class="visit__address" data-tw>Corjeuți, raionul Briceni</address>
+          <p><a class="link" href="https://www.google.com/maps?q=48.193331,27.046609" target="_blank" rel="noopener">Vezi locația pe hartă</a></p>
+          <dl class="hours"><dt>Vânzări</dt><dd>de la 7:00 la 19:00</dd><dt>Zilele</dt><dd>stabilite cu fiecare client</dd><dt>Sezonul</dt><dd>din martie până în octombrie</dd></dl>
+          <ul class="phones" id="telefoane">
+            <li><span class="phones__role">Administrator</span> <a class="ph-num" href="tel:+37369132335">069 132 335</a> <a href="viber://chat?number=%2B37369132335">Viber</a> <a href="https://wa.me/37369132335" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><span class="phones__role">Suport</span> <a class="ph-num" href="tel:+37369045002">069 045 002</a> <a href="viber://chat?number=%2B37369045002">Viber</a> <a href="https://wa.me/37369045002" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><span class="phones__role">Suport</span> <a class="ph-num" href="tel:+37369026436">069 026 436</a> <a href="viber://chat?number=%2B37369026436">Viber</a> <a href="https://wa.me/37369026436" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><span class="phones__role">Număr fix</span> <a class="ph-num" href="tel:+37324757166">0247 57 166</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact" aria-labelledby="close-h">
+  <div class="container">
+    <div class="close">
+      <h2 id="close-h" data-tw>Puii sunt limitați. Comandați din timp, de la 46 lei bucata.</h2>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+        <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
+      </div>
+    </div>
+    <div class="colophon">
+      <div class="colophon__where">
+        <address class="footer__address">Corjeuți, raionul Briceni</address>
+        <p><a class="link" href="https://www.google.com/maps?q=48.193331,27.046609" target="_blank" rel="noopener">Vezi locația pe hartă</a></p>
+      </div>
+      <div class="colophon__phones">
+        <h3>Contact</h3>
+        <ul class="footer__phones">
+          <li>Administrator: <a href="tel:+37369132335">069 132 335</a> <a href="viber://chat?number=%2B37369132335">Viber</a></li>
+          <li><a class="link" href="#telefoane">Toate numerele</a></li>
+        </ul>
+      </div>
+      <p class="colophon__hours">Vânzări de la 7:00 la 19:00, în zilele stabilite, din martie până în octombrie.</p>
+    </div>
+    <div class="footer__legal">
+      <span>&copy; 2026 Pui Corjeuți</span>
+      <a class="credits" href="credits.html">Fotografii: Unsplash, Wikimedia Commons; video: Pexels</a>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Acțiuni rapide">
+  <div class="container actionbar__in">
+    <p class="actionbar__what"><strong>Pui Hubbard vii</strong><span>de la 46 lei bucata</span></p>
+    <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+    <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
+  </div>
+</nav>
+
+<button class="btn btn--primary chat-fab" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Chat</button>
+<div id="chat" class="chat-panel" role="dialog" aria-label="Chat cu ferma" hidden>
+  <div class="chat-head"><strong data-tw>Întrebări despre pui</strong><button type="button" class="chat-x" data-chat-close aria-label="Închide chatul"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+  <div class="chat-log" data-chat-log aria-live="polite"></div>
+  <div class="chat-chips" data-chat-chips></div>
+  <form class="chat-form" data-chat-form novalidate>
+    <input type="text" autocomplete="off" placeholder="Scrieți întrebarea…" aria-label="Întrebarea">
+    <button class="btn btn--primary" type="submit">Trimite</button>
+  </form>
+</div>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/chick3d.js" defer></script>
+</body>
+</html>

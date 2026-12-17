@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ro" data-type="place" data-motion="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fotografii și video: Pui Corjeuți</title>
+<meta name="description" content="Sursele și licențele fotografiilor și video-ului de pe site-ul Pui Corjeuți.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pui Corjeuți: pui Hubbard vii">
+<meta property="og:description" content="Pui vaccinați de 500–600g, 1kg și 2kg+. De la 46 lei bucata.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3ebdc">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* The photo credits page (credits.html): the same Solstice system as index.html (cream paper, brown ink, one vermilion signal, Yeseva One over Archivo).
+   The shared part below (controls, nav, words, footer, chat, phone bar) is a copy of index.html's; keep the copies in step. */
+@import url("assets/tokens.css");
+@import url("assets/base.css");
+
+:root {
+  --nav-h: 72px;
+}
+
+/* ---------- page basics */
+body { color: var(--color-ink); }
+.lead { color: var(--color-ink-2); }
+.small { font: 600 var(--text-sm)/1.4 var(--font-outlier); color: var(--color-muted); }
+.section { padding-block: var(--space-2xl); }
+.band-ink, .band-paper { padding-block: var(--space-3xl); }
+.band-ink { background: var(--color-ink); color: var(--color-paper); }
+.band-ink .lead { color: var(--color-band-muted); }
+.band-ink :focus-visible { outline-color: var(--color-paper); }
+.band-paper { background: var(--color-paper-2); }
+.head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.head--split { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; }
+.head--split > h2 { grid-column: 1 / span 6; }
+.head--split > p { grid-column: 8 / span 5; }
+@media (max-width: 60rem) { .head--split > h2, .head--split > p { grid-column: 1 / -1; } }
+.btn-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); }
+a.link { text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* ---------- controls: the vermilion pill and the plain underlined one */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 600 var(--text-md)/1 var(--font-outlier); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--secondary, .btn--quiet { padding: 0 var(--space-2xs); border-radius: 0; background: none; color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; transition: text-decoration-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.band-ink .btn:focus-visible { outline-color: var(--color-paper); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+  .btn--secondary:hover, .btn--quiet:hover { background: none; text-decoration-color: var(--color-accent); }
+  a.link:hover, .phones a:hover, .colophon a:hover, .footer__legal a:hover { text-decoration-color: var(--color-accent); }
+}
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav__bar { position: relative; display: flex; align-items: center; gap: var(--space-xl); min-height: var(--nav-h); }
+.skip-link { position: absolute; left: var(--gutter); top: var(--space-xs); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); transform: translateY(-200%); }
+.skip-link:focus, .skip-link:focus-visible { transform: none; }
+.nav__logo { margin-right: auto; font: 400 var(--text-xl)/1 var(--font-display); text-decoration: none; white-space: nowrap; }
+.nav__links { display: flex; align-items: center; gap: var(--space-lg); }
+.nav__link { display: inline-flex; align-items: center; min-height: 44px; font: 500 var(--text-md)/1 var(--font-body); text-decoration: none; white-space: nowrap; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+@media (hover: hover) and (pointer: fine) { .nav__link:hover { text-decoration-line: underline; text-decoration-color: var(--color-accent); } }
+.nav__actions { display: flex; align-items: center; gap: var(--space-lg); }
+.nav__toggle { display: none; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; align-items: center; justify-content: center; }
+.nav__toggle .icon { width: 24px; height: 24px; }
+@media (min-width: 64rem) and (max-width: 77.4rem) { .nav__item--wide { display: none; } }
+@media (max-width: 63.99rem) {
+  .nav__toggle { display: inline-flex; }
+  .nav__links { display: none; }
+  .nav.is-open .nav__links { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-sm) var(--gutter) var(--space-lg); background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-ink); }
+  .nav.is-open .nav__item--wide { display: block; }
+  .nav.is-open .nav__link { min-height: 56px; width: 100%; font: 400 var(--text-xl)/1 var(--font-display); border-bottom: var(--rule-hair) solid var(--color-rule); }
+}
+@media (max-width: 40rem) { .nav__actions { display: none; } :root { --nav-h: 64px; } }
+
+/* ---------- words (the owner's ask): each word keeps its place and settles whole, a little low and soft first */
+.js [data-tw] .w { display: inline-block; opacity: 0; transform: translateY(0.4em); filter: blur(6px); transition: opacity 560ms var(--ease-out), transform 700ms var(--ease-out), filter 560ms var(--ease-out); }
+.js [data-tw] .w.on { opacity: 1; transform: none; filter: none; }
+.tw-instant .w { transition: none !important; }
+
+/* ---------- footer: the order once more, the place name set large, the colophon */
+.footer { padding-block: var(--space-3xl) calc(var(--space-xl) + var(--space-2xl)); border-top: var(--rule-bar) solid var(--color-ink); }
+.close { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); align-items: end; }
+.close h2 { grid-column: 1 / span 7; }
+.close__side { grid-column: 8 / span 5; display: grid; gap: var(--space-lg); }
+.close__word { margin: var(--space-2xl) 0 var(--space-xl); padding-bottom: 0.12em; font: 400 clamp(3.5rem, 17vw, 15rem)/1 var(--font-display); letter-spacing: var(--tracking-display); }
+.colophon { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.colophon h3 { font-size: var(--text-title); margin-bottom: var(--space-sm); }
+.colophon__where { grid-column: 1 / span 4; display: grid; gap: var(--space-xs); align-content: start; }
+.colophon__phones { grid-column: 5 / span 5; }
+.colophon__hours { grid-column: 10 / span 3; color: var(--color-ink-2); }
+.footer__address { font-style: normal; }
+.footer__phones { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); }
+.footer__phones li { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); }
+.footer__phones a[href^="tel"] { font-weight: 600; text-decoration: none; }
+.footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-2xl); font: 600 var(--text-sm)/1.4 var(--font-outlier); color: var(--color-muted); }
+@media (max-width: 60rem) {
+  .close h2, .close__side, .colophon__where, .colophon__phones, .colophon__hours { grid-column: 1 / -1; }
+}
+
+/* ---------- chat: a square well at the foot of the screen */
+.chat-fab { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky); }
+.chat-panel { position: fixed; right: var(--space-md); bottom: var(--space-md); z-index: var(--z-modal); display: flex; flex-direction: column; width: min(380px, calc(100% - 32px)); height: min(560px, calc(100dvh - 32px)); overflow: hidden; background: var(--color-paper-2); color: var(--color-ink); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.chat-panel[hidden] { display: none; }
+.chat-panel.is-opening { animation: chat-in 280ms var(--ease-out) both; transform-origin: 100% 100%; }
+@keyframes chat-in { from { opacity: 0; transform: translateY(12px) scale(0.96); } }
+.chat-head { display: flex; justify-content: space-between; align-items: center; padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.chat-head strong { font: 400 var(--text-lg)/1.2 var(--font-display); }
+.chat-x { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.chat-x:focus-visible { outline-color: var(--color-paper); outline-offset: -4px; }
+.chat-log { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); }
+.msg { max-width: 86%; padding: var(--space-sm) var(--space-sm); white-space: pre-line; font-size: var(--text-sm); line-height: 1.5; animation: msg-in 220ms var(--ease-out) both; }
+@keyframes msg-in { from { opacity: 0; transform: translateY(6px); } }
+.msg.bot { align-self: flex-start; background: var(--color-paper-3); }
+.msg.me { align-self: flex-end; background: var(--color-ink); color: var(--color-paper); }
+.msg a { color: inherit; font-weight: 600; }
+.msg.typing { display: inline-flex; align-items: center; gap: var(--space-2xs); padding: var(--space-md) var(--space-sm); }
+.msg.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-muted); animation: think 1s var(--ease-in-out) infinite; }
+.msg.typing i:nth-child(2) { animation-delay: 0.15s; }
+.msg.typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes think { 0%, 60%, 100% { transform: translateY(0); opacity: 0.4; } 30% { transform: translateY(-4px); opacity: 1; } }
+.chat-chips { display: flex; gap: var(--space-xs); overflow-x: auto; padding: 0 var(--space-sm) var(--space-sm); }
+.chat-chips button { flex: none; min-height: 44px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); background: var(--color-paper); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.chat-chips button:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) { .chat-chips button:hover { background: var(--color-paper-3); } }
+.chat-form { display: flex; gap: var(--space-xs); padding: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.chat-form input { flex: 1; min-width: 0; min-height: 48px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-ink); border-radius: 0; background: var(--color-paper); color: var(--color-ink); }
+
+/* ---------- the phone bar: the order and the chat at the foot, once the hero's button has gone */
+.actionbar { display: none; }
+@media (max-width: 40rem) {
+  .chat-fab { display: none; }
+  .actionbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); display: flex; align-items: center; gap: var(--space-md); padding: var(--space-sm) var(--gutter) calc(var(--space-sm) + env(safe-area-inset-bottom)); background: var(--color-paper); border-top: var(--rule-bar) solid var(--color-ink); transition: transform var(--dur-short) var(--ease-out); }
+  .actionbar .btn--primary { flex: 1; }
+  .actionbar[data-bar="hidden"] { transform: translateY(110%); }
+  .footer { padding-bottom: calc(var(--space-xl) + var(--space-3xl)); }
+}
+
+/* ---------- page changes */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: 220ms var(--ease-in) both vt-out; }
+::view-transition-new(root) { animation: 360ms var(--ease-out) both vt-in; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(8px); } }
+body.is-leaving { opacity: 0; transition: opacity 220ms var(--ease-in); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-tw] .w { opacity: 1; transform: none; filter: none; }
+  .chat-panel.is-opening, .msg { animation: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  body.is-leaving { transition: none; }
+}
+
+/* ---------- this page */
+.credits-page { padding-block: var(--space-2xl) var(--space-3xl); }
+.back { margin: 0 0 var(--space-lg); }
+.credits-page__head { display: grid; gap: var(--space-md); }
+.credit-list { max-width: 60rem; margin: var(--space-2xl) 0 0; padding: 0; list-style: none; border-top: var(--rule-bar) solid var(--color-ink); }
+.credit-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: var(--space-xs) var(--space-lg); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.credit-list__what { font: 400 var(--text-title)/1.3 var(--font-display); }
+.credit-list__what a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.credit-list__licence { font: 600 var(--text-sm)/1.4 var(--font-outlier); }
+.credit-list__licence a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+@media (hover: hover) and (pointer: fine) { .credit-list a:hover { text-decoration-color: var(--color-accent); } }
+@media (max-width: 40rem) { .credit-list li { grid-template-columns: minmax(0, 1fr); } }
+
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav__bar">
+    <a class="skip-link" href="#top">Sari la conținut</a>
+    <a class="nav__logo" href="index.html">Pui Corjeuți</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="index.html#pui">Prețuri</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#cum">Cum comandați</a></div>
+      <div class="nav__item nav__item--wide"><a class="nav__link" href="index.html#ingrijire">Îngrijire</a></div>
+      <div class="nav__item nav__item--wide"><a class="nav__link" href="index.html#intrebari">Întrebări</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#vizita">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Chat</button>
+      <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Meniu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="credits-page" id="credits" aria-labelledby="credits-h">
+    <div class="container">
+      <p class="back"><a class="link" href="index.html">Înapoi la pagina principală</a></p>
+      <div class="credits-page__head">
+        <h1 id="credits-h" data-tw>Fotografii și video</h1>
+        <p class="lead" data-tw>Fotografiile și video-ul de pe site sunt folosite cu licențele de mai jos, până vin pozele fermei.</p>
+      </div>
+      <ul class="credit-list">
+        <li><span class="credit-list__what"><a href="https://commons.wikimedia.org/wiki/File:Cornish_Rock_broiler_chicks.JPG">Earthdirt</a></span><span class="credit-list__licence"><a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></li>
+        <li><span class="credit-list__what"><a href="https://www.pexels.com/photo/37637927/">Fotografie Pexels</a> (doi pui pe pământ)</span><span class="credit-list__licence"><a href="https://www.pexels.com/license/">Licența Pexels</a></span></li>
+        <li><span class="credit-list__what"><a href="https://unsplash.com/photos/a754dd738587">Fotografii Unsplash</a> (6 cadre)</span><span class="credit-list__licence"><a href="https://unsplash.com/license">Licența Unsplash</a></span></li>
+        <li><span class="credit-list__what"><a href="https://www.pexels.com/video/adorable-chicks-on-green-grass-in-spring-29824543/">Video de pe Pexels</a></span><span class="credit-list__licence"><a href="https://www.pexels.com/license/">Licența Pexels</a></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact" aria-labelledby="close-h">
+  <div class="container">
+    <div class="close">
+      <h2 id="close-h" data-tw>Comandă puii de la Corjeuți</h2>
+      <div class="close__side">
+        <p class="lead" data-tw>De la 46 lei bucata. Ridicare de la 7:00 la 19:00.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+          <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
+        </div>
+      </div>
+    </div>
+    <p class="close__word" aria-hidden="true">Corjeuți</p>
+    <div class="colophon">
+      <div class="colophon__where">
+        <address class="footer__address">Corjeuți, raionul Briceni</address>
+        <p><a class="link" href="https://www.google.com/maps?q=48.193331,27.046609" target="_blank" rel="noopener">Vezi locația pe hartă</a></p>
+      </div>
+      <div class="colophon__phones">
+        <h3>Contact</h3>
+        <ul class="footer__phones">
+          <li>Administrator: <a href="tel:+37369132335">069 132 335</a> <a href="viber://chat?number=%2B37369132335">Viber</a></li>
+          <li>Suport: <a href="tel:+37369045002">069 045 002</a> <a href="viber://chat?number=%2B37369045002">Viber</a></li>
+          <li>Suport: <a href="tel:+37369026436">069 026 436</a> <a href="viber://chat?number=%2B37369026436">Viber</a></li>
+          <li>Număr fix: <a href="tel:+37324757166">0247 57 166</a></li>
+        </ul>
+      </div>
+      <p class="colophon__hours">Vânzări de la 7:00 la 19:00, în zilele stabilite, din martie până în octombrie.</p>
+    </div>
+    <div class="footer__legal">
+      <span>&copy; 2026 Pui Corjeuți</span>
+      <a class="credits" href="credits.html">Fotografii: Unsplash, Wikimedia Commons; video: Pexels</a>
+    </div>
+  </div>
+</footer>
+
+<button class="btn btn--primary chat-fab" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Chat</button>
+<div id="chat" class="chat-panel" role="dialog" aria-label="Chat cu ferma" hidden>
+  <div class="chat-head"><strong data-tw>Întrebări despre pui</strong><button type="button" class="chat-x" data-chat-close aria-label="Închide chatul"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+  <div class="chat-log" data-chat-log aria-live="polite"></div>
+  <div class="chat-chips" data-chat-chips></div>
+  <form class="chat-form" data-chat-form novalidate>
+    <input type="text" autocomplete="off" placeholder="Scrieți întrebarea…" aria-label="Întrebarea">
+    <button class="btn btn--primary" type="submit">Trimite</button>
+  </form>
+</div>
+
+<nav class="actionbar" aria-label="Acțiuni rapide">
+  <a class="btn btn--primary" href="comanda.html">Comandă pui</a>
+  <button class="btn btn--secondary" type="button" data-chat-open aria-controls="chat" aria-expanded="false">Întreabă în chat</button>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
